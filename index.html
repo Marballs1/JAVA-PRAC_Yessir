@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<header>
+    <link rel = "stylesheet" href = "styles.css">
+</header>
+<body>
+    <header id="mainHeader"> This is the Header </header>
+    <section>
+        <button onclick="highlightHeader()">Highlight header</button>
+        <button onclick="highlightFooter()">Highlight footer</button>
+        <button onclick="clearHighlight()">Clear highlight</button>
+    </section>
+
+
+    <script>
+        function highlightHeader() {
+        document.getElementById("mainHeader").style.backgroundColor = "lightblue";
+    }
+
+    function highlightFooter() {
+        document.getElementById("mainFooter").style.backgroundColor = "pink";
+    }
+
+    function clearHighlight() {
+        document.getElementById("mainHeader").style.backgroundColor = "lightgray";
+        document.getElementById("mainFooter").style.backgroundColor = "lightgray";
+    }
+    </script>
+
+   <button id = "Day" type="button" onclick="showDay()">Click me to display the day</button>
+
+   <p id="demo"></p>
+
+   <input type="number" id="num1" placeholder="Enter 1st number">
+    <input type="number" id="num2" placeholder="Enter 2nd number">
+    <button onclick="getSum()">Get sum</button>
+
+    <p id="sumOutput"></p>
+
+   <script>
+    function showDay() {
+    const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+    const today = new Date();
+    const dayName = days[today.getDay()];
+    document.getElementById("demo").innerHTML = "Today is a " + dayName + "!";
+     }
+
+    function getSum() {
+    const a = Number(document.getElementById("num1").value);
+    const b = Number(document.getElementById("num2").value);
+    const sum = a + b;
+
+    document.getElementById("sumOutput").innerHTML =
+        "The sum of " + a + " and " + b + " is " + sum + ".";
+}
+    </script>
+
+      <footer id = "mainFooter"> This is the footer </footer>
+    
+    </body>

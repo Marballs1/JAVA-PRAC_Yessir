@@ -1,0 +1,24 @@
+ body {
+        font-family: tahoma;
+    }
+
+    header, footer {
+        padding: 20px;
+        text-align: center;
+        background-color: lightgray; /* original color */
+        transition: all 1s ease;
+        font-weight: bold;
+    }
+
+    section {
+        padding: 20px;
+        text-align: center;
+    }
+
+    button {
+        margin: 5px;
+        padding: 10px 15px;
+        cursor: pointer;
+    }
+
+
